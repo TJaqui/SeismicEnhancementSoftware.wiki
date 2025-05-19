@@ -1,1 +1,1 @@
-Text example
+The software allows for noise attenuation and enhancement of two-dimensional (2D) and three-dimensional (3D) seismic images through a method based on dynamic guided learning. The enhancement of seismic images more effectively highlights seismic features, facilitating geological interpretation in the identification of structures such as faults, folds, and stratigraphic changes.
