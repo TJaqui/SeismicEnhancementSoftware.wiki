@@ -6,7 +6,8 @@
 Este documento describe las funcionalidades de la interfaz gráfica del software, proporcionando una guía paso a paso para cargar, visualizar, mejorar y guardar datos sísmicos en formato **`.segy`**.
 
 ## 1️⃣ Cargar los datos sísmicos
-En la parte superior izquierda de la ventana principal se encuentra el botón: **Open**.
+En la parte superior izquierda de la ventana principal se encuentra el botón **Open**.
+
 ![](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/wiki/wiki/main_window.png)
 
 
