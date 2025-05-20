@@ -45,10 +45,11 @@ Este proceso:
 
 ## 4️⃣ *Fine-tuning*
 
-El botón **`Adapt to data`** permite realizar un **fine-tuning** del modelo de mejoramiento cuando el resultado no ha logrado atenuar satisfactoriamente ciertas zonas con alto contenido de ruido.
+El botón **`Adapt to data`** permite realizar un "fine-tuning" del modelo de mejoramiento cuando el resultado no ha logrado atenuar satisfactoriamente ciertas zonas con alto contenido de ruido.
 
 - Seleccionar un rango específico de los datos sísmicos donde el modelo requiere ajuste (x from, y from).
 - Realizar una adaptación localizada del modelo basada en las características de ruido presentes en ese segmento.
+- Se deben establecer los híper-parámetros que se usarán para el "fine-tuning".
 
 ## 5️⃣ Guardar datos sísmicos mejorados
 
@@ -56,15 +57,15 @@ Para exportar los datos mejorados:
 
 1. Haz clic en **Save file**.
 2. Selecciona la ubicación y el nombre del archivo de salida.
-3. El archivo se guardará en formato **SEGY**.
-Se deben esablecer los híper-parámetros que se usarán para el "fine-tuning".
+3. El archivo se guardará en formato **`.segy`**.
 
 ## 6️⃣ Comparación: Original vs Mejorado
 
 El software incluye una opción para visualizar:
+
 - **Seismic field** → Dato original.
 - **Seismic field – enhancement** → Dato mejorado.
 
 Esto permite una comparación directa para validar los cambios generados por el proceso de mejoramiento.
  
-📌 *Este documento es parte de la documentación oficial del proyecto y puede actualizarse con futuras versiones del software.*
+📌 Este documento forma parte de la documentación oficial del *Seismic Enhancement Software* y podrá actualizarse en futuras versiones.
