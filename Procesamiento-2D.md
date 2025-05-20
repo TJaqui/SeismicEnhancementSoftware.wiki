@@ -43,7 +43,7 @@ Este proceso:
 - Atenúa el ruido de la imagen. 
 - Resalta las amplitudes de la imagen. 
 
-## 4️⃣ *Fine-tuning* con `Adapt to data`
+## 4️⃣ *Fine-tuning*
 
 El botón **`Adapt to data`** permite realizar un **fine-tuning** del modelo de mejoramiento cuando el resultado no ha logrado atenuar satisfactoriamente ciertas zonas con alto contenido de ruido.
 
