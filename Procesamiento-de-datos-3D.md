@@ -56,7 +56,9 @@ El botón **Adapt to data** permite realizar un "fine-tuning" del modelo de mejo
 
 - Seleccionar un rango específico de los datos sísmicos donde el modelo requiere ajuste (x from, y from).
 - Realizar una adaptación localizada del modelo basada en las características de ruido presentes en ese segmento.
-- Se deben esablecer los híper-parámetros que se usarán para el "fine-tuning". Los valores por defecto se muestran en la imagen.
+- Se deben esablecer los híper-parámetros que se usarán para el "fine-tuning". 
+
+Los valores por defecto se muestran en la imagen.
 
 ![](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/wiki/wiki/adapt_to_data.png)
 
