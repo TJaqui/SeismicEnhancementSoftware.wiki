@@ -18,7 +18,7 @@ En la parte superior izquierda de la ventana principal se encuentra el botón **
    - **2D:** Dato sísmico bi-dimensional.
    - **3D:** Dato sísmico tri-dimensional.
 
-Para este caso marcar la opción **`3D`** siguido del botón **`ok`** para confirmar su selección.
+Para este caso marcar la opción **`3D`** seguido del botón **`ok`** para confirmar su selección.
 
 ![](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/wiki/wiki/data_type_3D.png)
 
