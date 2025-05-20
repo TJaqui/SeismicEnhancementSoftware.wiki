@@ -1,10 +1,10 @@
-Welcome to the SeismicEnhancementSoftware wiki!
+¡Bienvenido a la wiki de SeismicEnhancementSoftware!
 
-The software allows for noise attenuation and enhancement of two-dimensional (2D) and three-dimensional (3D) seismic images through a method based on dynamic guided learning. The enhancement of seismic images more effectively highlights seismic features, facilitating geological interpretation in the identification of structures such as faults, folds, and stratigraphic changes.
+Este software permite la atenuación de ruido y el mejoramiento de imágenes sísmicas bidimensionales (2D) y tridimensionales (3D) mediante un método basado en aprendizaje guiado dinámico. El mejoramiento de las imágenes sísmicas resalta de manera más efectiva las características sísmicas, facilitando la interpretación geológica en la identificación de estructuras como fallas, pliegues y cambios estratigráficos.
 
 ## Funcionalidades
 
-En este documento se describen las funcionalidades de la interfaz gráfica del software, explicando paso a paso el flujo de trabajo para cargar, visualizar, mejorar y guardar datos sísmicos en formato SEGY. 
+En este documento se describen las funcionalidades de la interfaz gráfica del software, explicando paso a paso el flujo de trabajo para cargar, visualizar, mejorar y guardar datos sísmicos 2D en formato SEGY. 
 
 ## 1️⃣ Cargar datos sísmicos
 
@@ -34,14 +34,7 @@ Después de cargar los datos, estos se presentan como una imagen en función del
 - **Wiggle:**
   - Muestra las trazas individuales en formato de curva. 
 
-## 3️⃣ Adaptación y selección de rango de la imagen sísmica 
-
-El botón **Adapt to data** permite:
-
-- Seleccionar un **rango de trazas** o la imagen completa para realizar el mejoramiento. 
-- Elegir el **conjunto de parámetros** específicos para el mejoramiento. 
-
-## 4️⃣ Mejoramiento de los datos sísmicos
+## 3️⃣ Mejoramiento de los datos sísmicos
 
 Con **Enhance data**, se ejecuta el algoritmo de **aprendizaje guiado dinámico** sobre el rango previamente seleccionado. 
 
@@ -49,6 +42,13 @@ Este proceso:
 
 - Atenúa el ruido de la imagen. 
 - Resalta las amplitudes de la imagen. 
+
+## 4️⃣ *Fine-tuning* con `Adapt to data`
+
+El botón **`Adapt to data`** permite realizar un **fine-tuning** del modelo de mejoramiento cuando el resultado no ha logrado atenuar satisfactoriamente ciertas zonas con alto contenido de ruido.
+
+- Seleccionar un **rango específico de la imagen** sísmica donde el modelo requiere ajuste.
+- Realizar una **adaptación localizada** del modelo basada en las características de ruido presentes en ese segmento.
 
 ## 5️⃣ Guardar datos sísmicos mejorados
 
