@@ -1,10 +1,8 @@
-¡Bienvenido a la wiki de SeismicEnhancementSoftware!
-
-Este software permite la atenuación de ruido y el mejoramiento de imágenes sísmicas bidimensionales (2D) y tridimensionales (3D) mediante un método basado en aprendizaje guiado dinámico. El mejoramiento de las imágenes sísmicas resalta de manera más efectiva las características sísmicas, facilitando la interpretación geológica en la identificación de estructuras como fallas, pliegues y cambios estratigráficos.
+**Ned** permite atenuar el ruido y mejorar datos sísmicos bi-dimensionales (2D) a partir de un método basado en aprendizaje dinámico guiado. La mejora de los datos sísmicos resalta con mayor detalle las características sísmicas, facilitando la interpretación geológica en la identificación de estructuras como fallas, pliegues y cambios estratigráficos.
 
 ## Funcionalidades
 
-En este documento se describen las funcionalidades de la interfaz gráfica del software, explicando paso a paso el flujo de trabajo para cargar, visualizar, mejorar y guardar datos sísmicos 2D en formato SEGY. 
+Este documento describe las funcionalidades de la interfaz gráfica del software, proporcionando una guía paso a paso para cargar, visualizar, mejorar y guardar datos sísmicos en formato **`.segy`**.
 
 ## 1️⃣ Cargar datos sísmicos
 
