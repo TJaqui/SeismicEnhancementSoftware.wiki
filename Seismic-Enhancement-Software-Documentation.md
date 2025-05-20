@@ -2,71 +2,68 @@ Welcome to the SeismicEnhancementSoftware wiki!
 
 The software allows for noise attenuation and enhancement of two-dimensional (2D) and three-dimensional (3D) seismic images through a method based on dynamic guided learning. The enhancement of seismic images more effectively highlights seismic features, facilitating geological interpretation in the identification of structures such as faults, folds, and stratigraphic changes.
 
-## Funcionalities
+## Funcionalidades
 
-This document describes the functionalities of the software's graphical interface, providing a step-by-step guide for loading, visualizing, enhancing, and saving seismic data in SEGY format.
+En este documento se describen las funcionalidades de la interfaz gráfica del software, explicando paso a paso el flujo de trabajo para cargar, visualizar, mejorar y guardar datos sísmicos en formato SEGY. 
 
-## 1️⃣ Load Seismic Data
+## 1️⃣ Cargar datos sísmicos
 
-In the top-left corner of the main window, you'll find the **`Open`** button.
+En la parte superior izquierda de la ventana principal se encuentra el botón **Open**.  
 
-### Steps:
-1. Click on **Open**.
-2. A file explorer will open for you to select a file in **SEGY** format.
-3. The system will prompt you to select the data type:
-   - **2D:** Two-dimensional seismic data.
-   - **3D:** Three-dimensional seismic data.
+### Pasos:
+1. Haz clic en **Open**.
+2. Se abre el explorador de archivos para seleccionar un archivo en formato **SEGY**. 
+3. El sistema te pedirá seleccionar el tipo de datos:
+   - **2D:** Datos sísmicos bidimensionales.
+   - **3D:** Datos sísmicos tridimensionales.
 
-## 2️⃣ Seismic Data Visualization
+## 2️⃣ Visualización de los datos sísmicos
 
-After loading the data, it is displayed as an image based on time (or depth) and trace number.
+Después de cargar los datos, estos se presentan como una imagen en función del tiempo (o profundidad) y el número de traza. 
 
-### Available visualization modes:
+### Modos de visualización disponibles:
 
 - **Seismic (color):**
-  - High amplitudes: Reds and yellows
-  - Low amplitudes: Blues and violets
+  - Amplitudes altas: Rojos y amarillos 
+  - Amplitudes bajas: Azules y violetas 
 
-- **Gray (grayscale):**
-  - High amplitudes: Light gray / white
-  - Low amplitudes: Dark gray / black
+- **Gray (escala de grises):**
+  - Amplitudes altas: gris claro / blanco
+  - Amplitudes bajas: gris oscuro / negro
 
 - **Wiggle:**
-  - Displays individual traces as wiggle curves.
+  - Muestra las trazas individuales en formato de curva. 
 
-## 3️⃣ Adapting and Selecting the Seismic Image Range
+## 3️⃣ Adaptación y selección de rango de la imagen sísmica 
 
-The **`Adapt to data`** button allows you to:
+El botón **Adapt to data** permite:
 
-- Select a **range of traces** or the entire image for enhancement.
-- Choose a **set of specific parameters** for the enhancement process.
+- Seleccionar un **rango de trazas** o la imagen completa para realizar el mejoramiento. 
+- Elegir el **conjunto de parámetros** específicos para el mejoramiento. 
 
+## 4️⃣ Mejoramiento de los datos sísmicos
 
-## 4️⃣ Seismic Data Enhancement
+Con **Enhance data**, se ejecuta el algoritmo de **aprendizaje guiado dinámico** sobre el rango previamente seleccionado. 
 
-By clicking **`Enhance data`**, the **guided dynamic learning** algorithm is executed on the previously selected range.
+Este proceso:
 
-This process:
+- Atenúa el ruido de la imagen. 
+- Resalta las amplitudes de la imagen. 
 
-- Reduces noise in the image.
-- Highlights amplitude contrasts.
+## 5️⃣ Guardar datos sísmicos mejorados
 
+Para exportar los datos mejorados:
 
-## 5️⃣ Save Enhanced Seismic Data
+1. Haz clic en **Save file**.
+2. Selecciona la ubicación y el nombre del archivo de salida.
+3. El archivo se guardará en formato **SEGY**.
 
-To export the enhanced data:
+## 6️⃣ Comparación: Original vs Mejorado
 
-1. Click on **`Save file`**.
-2. Choose the location and name for the output file.
-3. The file will be saved in **SEGY** format.
+El software incluye una opción para visualizar:
+- **Seismic field** → Dato original.
+- **Seismic field – enhancement** → Dato mejorado.
 
-## 6️⃣ Comparison: Original vs Enhanced
-
-The software includes an option to visualize:
-- **`Seismic field`** → Original data.
-- **`Seismic field – enhancement`** → Enhanced data.
-
-This enables a direct comparison to validate the changes made by the enhancement process.
-
-
-📌 *This document is part of the official project documentation and may be updated in future versions of the software.*
+Esto permite una comparación directa para validar los cambios generados por el proceso de mejoramiento.
+ 
+📌 *Este documento es parte de la documentación oficial del proyecto y puede actualizarse con futuras versiones del software.*
