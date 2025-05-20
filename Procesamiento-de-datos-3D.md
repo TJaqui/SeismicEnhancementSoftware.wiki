@@ -50,7 +50,7 @@ Si se desea mejorar una sección en específico se debe dar click en **Enhance d
 
 ![](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/wiki/wiki/data_ranges.png)
 
-## 4️⃣ *Fine-tuning*
+## 4️⃣ Fine-tuning
 
 El botón **Adapt to data** permite realizar un "fine-tuning" del modelo de mejoramiento cuando el resultado no ha logrado atenuar satisfactoriamente ciertas zonas con alto contenido de ruido.
 
