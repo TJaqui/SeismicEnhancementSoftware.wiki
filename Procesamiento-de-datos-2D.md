@@ -49,7 +49,7 @@ Este proceso:
 - Atenúa el ruido de los datos. 
 - Resalta las amplitudes de los datos.
 
-![Enhance_data](https://github.com/user-attachments/assets/70164088-ca99-44b6-87ac-567e842a18b5)
+![Enhance_data](https://github.com/user-attachments/assets/3b01a372-1d0e-4723-b109-aedbfe342fa9)
 
 ## 4️⃣ *Fine-tuning*
 
@@ -59,7 +59,7 @@ El botón **`Adapt to data`** permite realizar un "fine-tuning" del modelo de me
 - Realizar una adaptación localizada del modelo basada en las características de ruido presentes en ese segmento.
 - Se deben establecer los híper-parámetros que se usarán para el "fine-tuning".
 
-![Fine_tuning](https://github.com/user-attachments/assets/86f92c7a-e191-4a5e-8f37-d4b837bc3488)
+![Fine_tuning](https://github.com/user-attachments/assets/6aa5294b-9660-46a2-8d31-39d99f04a7ec)
 
 ## 5️⃣ Guardar datos sísmicos mejorados
 
