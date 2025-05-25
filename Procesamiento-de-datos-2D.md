@@ -15,12 +15,11 @@ En la parte superior izquierda de la ventana principal se encuentra el botón **
 2. El sistema le pedirá seleccionar el tipo de dato:
    - **2D:** Dato sísmico bi-dimensional.
    - **3D:** Dato sísmico tri-dimensional.
-3. El explorador de archivos se abrirá predeterminadamente en el disco local (C:). Allí se podrá seleccionar el archivo en formato `.segy` para su procesamiento.
-
-
 Para este caso marcar la opción `2D` seguido del botón `ok` para confirmar su selección.
 
 ![2D_data](https://github.com/user-attachments/assets/4640b9ec-6c41-49bb-9699-884459a6194e)
+
+3. El explorador de archivos se abrirá predeterminadamente en el disco local (C:). Allí se podrá seleccionar el archivo en formato `.segy` para su procesamiento.
 
 ## 2️⃣ Visualización de los datos sísmicos
 
