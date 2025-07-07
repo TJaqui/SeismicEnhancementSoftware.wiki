@@ -6,9 +6,9 @@ Este documento describe las funcionalidades de la interfaz gráfica del software
 
 ## 1️⃣ Cargar datos sísmicos
 
-En la parte superior izquierda de la ventana principal se encuentra el botón **Open**.  
+Al iniciar el software en la ventana principal se encuentra el botón **Open**.  
 
-![main_window](https://github.com/user-attachments/assets/2ee6fbe1-9b38-4727-968e-06799f7e02cc)
+![main_window](https://raw.githubusercontent.com/TJaqui/SeismicEnhancementSoftware/refs/heads/wiki/wiki/open_file.JPG)
 
 ### Pasos:
 1. Dar click en el botón **Open**.
@@ -17,7 +17,7 @@ En la parte superior izquierda de la ventana principal se encuentra el botón **
    - **3D:** Dato sísmico tri-dimensional.
 Para este caso marcar la opción `2D` seguido del botón `ok` para confirmar su selección.
 
-![2D_data](https://github.com/user-attachments/assets/4640b9ec-6c41-49bb-9699-884459a6194e)
+![2D_data](https://raw.githubusercontent.com/TJaqui/SeismicEnhancementSoftware/refs/heads/wiki/wiki/select_data_type.JPG)
 
 3. El explorador de archivos se abrirá predeterminadamente en el disco local (C:). Allí se podrá seleccionar el archivo en formato `.segy` para su procesamiento.
 
@@ -38,18 +38,18 @@ Después de cargar los datos, estos se presentan como una imagen en función del
 - **Wiggle:**
   - Muestra las trazas individuales en formato de curva. 
 
-![Menu_atributos_sísmicos](https://github.com/user-attachments/assets/6d09bc60-932b-4337-9af1-288e16dd2136)
+![Despliegue_view](https://raw.githubusercontent.com/TJaqui/SeismicEnhancementSoftware/refs/heads/wiki/wiki/type_view.JPG)
 
 ## 3️⃣ Mejoramiento de los datos sísmicos
 
-Con **`Enhance data`**, se ejecuta el algoritmo de **aprendizaje guiado dinámico** sobre los valores previamente seleccionados. 
+Con **`Enhance`**, se ejecuta el algoritmo de **aprendizaje guiado dinámico** sobre los valores previamente seleccionados. 
 
 Este proceso:
 
 - Atenúa el ruido de los datos. 
 - Resalta las amplitudes de los datos.
 
-![Enhance_data](https://github.com/user-attachments/assets/3b01a372-1d0e-4723-b109-aedbfe342fa9)
+![Enhance_data](https://raw.githubusercontent.com/TJaqui/SeismicEnhancementSoftware/refs/heads/wiki/wiki/data_range.JPG)
 
 ## 4️⃣ *Fine-tuning*
 
