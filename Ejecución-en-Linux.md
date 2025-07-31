@@ -1,3 +1,38 @@
+##  Ejecución del proyecto en Windows
+
+Esta sección explica cómo ejecutar el software **Ned** en sistemas Linux, garantizando que todas las dependencias estén correctamente instaladas para su uso completo.
+
+---
+
+### 1️⃣ Clonar el repositorio
+
+Para obtener el código fuente, utiliza el siguiente comando:
+
+```bash
+git clone https://github.com/TJaqui/SeismicEnhancementSoftware
+cd SeismicEnhancementSoftware
+```
+---
+
+### 2️⃣ Crear entorno Conda
+
+El entorno de Python debe configurarse utilizando Anaconda:
+
+```bash
+conda env create -f environment_clean.yml
+conda activate graph
+```
+
+Esto instalará todas las dependencias de Python requeridas por el proyecto.
+
+### 3️⃣ Ejecutar la aplicación
+
+Una vez configurado el entorno, ejecuta el programa con:
+
+```bash
+python main.py
+```
+
 ## 🐧 Ejecución del proyecto en Linux
 
 Esta sección explica cómo ejecutar el software **Ned** en sistemas Linux, garantizando que todas las dependencias estén correctamente instaladas para su uso completo.
