@@ -1,4 +1,4 @@
-##  Ejecución del proyecto en Windows
+## :floppy_disk: Ejecución del proyecto en Windows
 
 Esta sección explica cómo ejecutar el software **Ned** en Windows, garantizando que todas las dependencias estén correctamente instaladas para su uso completo.
 
