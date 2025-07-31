@@ -20,7 +20,7 @@ El entorno de Python debe configurarse utilizando Anaconda:
 
 ```bash
 conda env create -f environment_clean.yml
-conda activate ned
+conda activate graph
 ```
 
 Esto instalará todas las dependencias de Python requeridas por el proyecto.
