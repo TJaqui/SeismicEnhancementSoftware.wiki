@@ -12,9 +12,6 @@ Para obtener el código fuente, utiliza el siguiente comando:
 git clone https://github.com/TJaqui/SeismicEnhancementSoftware
 cd SeismicEnhancementSoftware
 ```
-
-> Reemplaza `tu-usuario/tu-repo` por la ruta real de tu repositorio.
-
 ---
 
 ### 2️⃣ Crear entorno Conda
