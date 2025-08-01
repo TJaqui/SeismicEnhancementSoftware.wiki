@@ -1,17 +1,22 @@
-## Requisitos mínimos
+## ⚙️ Requisitos del sistema
 
-Sistema operativo: Windows 10/11, Ubuntu 24.04
+Asegúrate de que tu equipo cumple con los siguientes requisitos para ejecutar **Ned** de manera eficiente.
 
-RAM: 12 GB 
+---
 
-## Requisitos recomendados
+### ✅ Requisitos mínimos
 
-Sistema operativo: Windows 10/11, Ubuntu 24.04
+- **Sistema operativo:** Windows 10/11 o Ubuntu 24.04  
+- **Memoria RAM:** 12 GB  
 
-Procesador: Intel(R) Core™ i7-10700K CPU @ 3.80 GHz 3.79 GHz
+---
 
-RAM: 32 GB 
+### 💡 Requisitos recomendados
 
-GPU: Nvidia GeForce RTX 3080 Ti
+- **Sistema operativo:** Windows 10/11 o Ubuntu 24.04  
+- **Procesador:** Intel® Core™ i7-10700K @ 3.80 GHz  
+- **Memoria RAM:** 32 GB  
+- **Tarjeta gráfica (GPU):** Nvidia GeForce RTX 3080 Ti  
+- **Memoria de video (VRAM):** 12 GB  
 
-VRAM: 12 GB
+---
