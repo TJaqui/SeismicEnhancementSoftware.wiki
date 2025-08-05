@@ -1,6 +1,6 @@
 **Ned** permite atenuar el ruido y mejorar datos sísmicos tri-dimensionales (3D) a partir de un método basado en aprendizaje dinámico guiado. La mejora de los datos sísmicos resalta con mayor detalle las características sísmicas, facilitando la interpretación geológica en la identificación de estructuras como fallas, pliegues y cambios estratigráficos.
 
-## Nota
+## 📌 Nota
 
 Los datos no deben tener espacios sin información, de ser así debe rellenarlos con cero.
 
