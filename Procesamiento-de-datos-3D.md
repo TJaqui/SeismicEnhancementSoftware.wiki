@@ -9,10 +9,9 @@ Los datos no deben tener espacios sin información, de ser así debe rellenarlos
 Este documento describe las funcionalidades de la interfaz gráfica del software, proporcionando una guía paso a paso para cargar, visualizar, mejorar y guardar datos sísmicos en formato **`.segy`**.
 
 ## 1️⃣ Cargar los datos sísmicos
-En la parte superior izquierda de la ventana principal se encuentra el botón **Open**.
+Al iniciar el software en la ventana principal se encuentra el botón **Open**. 
 
-![](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/wiki/wiki/main_window.png)
-
+![main_window](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/start.JPG)
 
 ### Pasos:
 1. Dar click en el botón **Open**.
@@ -23,7 +22,7 @@ En la parte superior izquierda de la ventana principal se encuentra el botón **
 
 Para este caso marcar la opción **`3D`** seguido del botón **`ok`** para confirmar su selección.
 
-![](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/wiki/wiki/data_type_3D.png)
+![3D_data](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/select_mode3d.JPG)
 
 ## 2️⃣ Visualización de los datos sísmicos
 Después de cargar los datos, estos se presentan como un cubo en función del tiempo (o profundidad), **Iline** cuya es una dirección horizontal y una dirección perpendicular a esta llamada **Crossline**.
@@ -42,16 +41,18 @@ Para ver los cambios en el modo de visualizaión se debe marcar el cuadro corres
 
 ## 3️⃣ Mejoramiento de los datos sísmicos
 
-Con **Enhance data**, se ejecuta el algoritmo de **aprendizaje guiado dinámico** sobre los valores previamente seleccionados. 
+Con **`Enhance`**, se ejecuta el algoritmo de **aprendizaje guiado dinámico** sobre los valores previamente seleccionados. 
 
 Este proceso:
 
 - Atenúa el ruido de los datos. 
-- Resalta las amplitudes de los datos. 
+- Resalta las amplitudes de los datos.
 
-Si se desea mejorar una sección en específico se debe dar click en **Enhance data** y seleccionar la opción **Section of Cube**. Allí se podrá limitar los datos sísmicos para obtener un mejoramiento de la sección delimitada.
+![Enhance_data](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/enhance3d.JPG)
 
-![](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/wiki/wiki/data_ranges.png)
+Al hacer click en **`Pick in the canvas`**, se puede seleccionar el área en la que se ejecutará el algoritmo de **aprendizaje guiado dinámico**. 
+
+![Pick_canvas](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/pick_in_canvas.JPG)
 
 ## 4️⃣ Fine-tuning
 
@@ -63,7 +64,7 @@ El botón **Adapt to data** permite realizar un "fine-tuning" del modelo de mejo
 
 Los valores por defecto se muestran en la imagen.
 
-![](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/wiki/wiki/adapt_to_data.png)
+![Fine_tuning](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/adapt_data.JPG)
 
 ## 5️⃣ Guardar los datos sísmicos mejorados
 
@@ -73,11 +74,17 @@ Para exportar los datos mejorados:
 2. Selecciona la ubicación y el nombre del archivo de salida.
 3. El archivo se guardará en formato **`.segy`**.
 
-## 6️⃣ Comparación: Original vs Mejorado
+![Save_data](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/save_data.JPG)
+
+## 6️⃣ Comparación: Original vs Mejorado vs Diferencia
 
 El software incluye una opción para visualizar:
+
 - **Seismic field** → Dato original.
 - **Seismic field – enhancement** → Dato mejorado.
+- **Seismic field – Difference** → Diferencia.
+
+![Data_view](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/data_view2d.JPG)
 
 Esto permite una comparación directa para validar los cambios generados por el proceso de mejoramiento.
 
