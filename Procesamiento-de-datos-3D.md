@@ -84,7 +84,7 @@ El software incluye una opción para visualizar:
 - **Seismic field – enhancement** → Dato mejorado.
 - **Seismic field – Difference** → Diferencia.
 
-![Data_view](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/data_view2d.JPG)
+![Data_view](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/data_view3d.JPG)
 
 Esto permite una comparación directa para validar los cambios generados por el proceso de mejoramiento.
 
