@@ -8,7 +8,7 @@ Este documento describe las funcionalidades de la interfaz gráfica del software
 
 Al iniciar el software en la ventana principal se encuentra el botón **Open**.  
 
-![main_window](https://raw.githubusercontent.com/TJaqui/SeismicEnhancementSoftware/refs/heads/wiki/wiki/open_file.JPG)
+![main_window](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/start.JPG)
 
 ### Pasos:
 1. Dar click en el botón **Open**.
@@ -17,7 +17,7 @@ Al iniciar el software en la ventana principal se encuentra el botón **Open**.
    - **3D:** Dato sísmico tri-dimensional.
 Para este caso marcar la opción `2D` seguido del botón `ok` para confirmar su selección.
 
-![2D_data](https://raw.githubusercontent.com/TJaqui/SeismicEnhancementSoftware/refs/heads/wiki/wiki/select_data_type.JPG)
+![2D_data](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/select_mode.JPG)
 
 3. El explorador de archivos se abrirá predeterminadamente en el disco local (C:). Allí se podrá seleccionar el archivo en formato `.segy` para su procesamiento.
 
@@ -35,10 +35,11 @@ Después de cargar los datos, estos se presentan como una imagen en función del
   - Amplitudes altas: gris claro / blanco
   - Amplitudes bajas: gris oscuro / negro
 
-- **Wiggle:**
-  - Muestra las trazas individuales en formato de curva. 
+- **Viridis:**
+  - Amplitudes altas: Amarillo y verde claro
+  - Amplitudes bajas: Azul oscuro y morado 
 
-![Despliegue_view](https://raw.githubusercontent.com/TJaqui/SeismicEnhancementSoftware/refs/heads/wiki/wiki/type_view.JPG)
+![Despliegue_view](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/view.JPG)
 
 ## 3️⃣ Mejoramiento de los datos sísmicos
 
@@ -49,7 +50,7 @@ Este proceso:
 - Atenúa el ruido de los datos. 
 - Resalta las amplitudes de los datos.
 
-![Enhance_data](https://raw.githubusercontent.com/TJaqui/SeismicEnhancementSoftware/refs/heads/wiki/wiki/data_range.JPG)
+![Enhance_data](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/enhance2d.JPG)
 
 ## 4️⃣ *Fine-tuning*
 
@@ -59,7 +60,7 @@ El botón **`Adapt to data`** permite realizar un "fine-tuning" del modelo de me
 - Realizar una adaptación localizada del modelo basada en las características de ruido presentes en ese segmento.
 - Se deben establecer los híper-parámetros que se usarán para el "fine-tuning".
 
-![Fine_tuning](https://github.com/user-attachments/assets/6aa5294b-9660-46a2-8d31-39d99f04a7ec)
+![Fine_tuning](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/adapt_data.JPG)
 
 ## 5️⃣ Guardar datos sísmicos mejorados
 
@@ -69,12 +70,17 @@ Para exportar los datos mejorados:
 2. Selecciona la ubicación y el nombre del archivo de salida.
 3. El archivo se guardará en formato **`.segy`**.
 
+![Save_data](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/save_data.JPG)
+
 ## 6️⃣ Comparación: Original vs Mejorado
 
 El software incluye una opción para visualizar:
 
 - **Seismic field** → Dato original.
 - **Seismic field – enhancement** → Dato mejorado.
+- **Seismic field – Difference** → Diferencia.
+
+![Data_view](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/data_view2d.JPG)
 
 Esto permite una comparación directa para validar los cambios generados por el proceso de mejoramiento.
  
