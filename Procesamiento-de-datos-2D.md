@@ -52,6 +52,10 @@ Este proceso:
 
 ![Enhance_data](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/enhance2d.JPG)
 
+Al hacer click en **`Pick in the canvas`**, se puede seleccionar el área en la que se ejecutará el algoritmo de **aprendizaje guiado dinámico**. 
+
+![Pick_canvas](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/pick_in_canvas.JPG)
+
 ## 4️⃣ *Fine-tuning*
 
 El botón **`Adapt to data`** permite realizar un "fine-tuning" del modelo de mejoramiento cuando el resultado no ha logrado atenuar satisfactoriamente ciertas zonas con alto contenido de ruido.
