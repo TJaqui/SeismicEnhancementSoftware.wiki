@@ -76,7 +76,7 @@ Para exportar los datos mejorados:
 
 ![Save_data](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/save_data.JPG)
 
-## 6️⃣ Comparación: Original vs Mejorado
+## 6️⃣ Comparación: Original vs Mejorado vs Diferencia
 
 El software incluye una opción para visualizar:
 
