@@ -37,7 +37,7 @@ De manera predeterminada **Iline** se establece en 100 y **Crossline** en 300. E
 
 ![View](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/view3d.JPG)
 
-Para ver los cambios en el modo de visualizaión se debe marcar el cuadro correspondiente.
+Para ver los cambios en el modo de visualización se debe marcar el cuadro correspondiente.
 
 ## 3️⃣ Mejoramiento de los datos sísmicos
 
