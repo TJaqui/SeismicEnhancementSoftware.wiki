@@ -35,7 +35,7 @@ Después de cargar los datos, estos se presentan como un cubo en función del ti
 
 De manera predeterminada **Iline** se establece en 100 y **Crossline** en 300. En la parte superior se encunetran estos valores, donde para editarlos se puede escribir la coordenada clickeando el número. De la misma manera, con las flechas se pueden incrementar estos valores.
 
-![](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/wiki/wiki/seismic_data.png)
+![View](https://github.com/TJaqui/SeismicEnhancementSoftware/blob/main/wiki/view3d.JPG)
 
 Para ver los cambios en el modo de visualizaión se debe marcar el cuadro correspondiente.
 
